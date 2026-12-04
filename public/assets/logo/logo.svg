@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-labelledby="title desc">
+  <title id="title">Santoso Aluminium</title>
+  <desc id="desc">Santoso Aluminium logo</desc>
+  <rect width="320" height="96" rx="18" fill="#081a35"/>
+  <rect x="18" y="18" width="60" height="60" rx="16" fill="#fb7800"/>
+  <path d="M34 48L52 30L70 48L52 66L34 48Z" fill="#fff" opacity="0.9"/>
+  <path d="M46 32h12v32H46zM34 44h36v12H34z" fill="#fff" opacity="0.2"/>
+  <text x="96" y="53" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="1">SANTOSO</text>
+  <text x="96" y="76" fill="#ffb468" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="3">ALUMINIUM</text>
+</svg>

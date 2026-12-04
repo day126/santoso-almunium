@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Santoso Aluminium | Pintu &amp; Jendela Aluminium Pekalongan</title><meta name="description" content="Santoso Aluminium menghadirkan pilihan pintu dan jendela aluminium dengan dukungan PT.WIGULI dan garansi 5 tahun. Hubungi kami di Kedungwuni, Pekalongan."/><meta name="keywords" content="Santoso Aluminium, pintu aluminium, jendela aluminium, aluminium Pekalongan, Kedungwuni, PT.WIGULI"/><meta name="robots" content="index,follow"/><meta property="og:type" content="website"/><meta property="og:title" content="Santoso Aluminium | Pintu &amp; Jendela Aluminium"/><meta property="og:description" content="Pilihan pintu dan jendela aluminium Santoso Aluminium, didukung PT.WIGULI dan dilengkapi garansi 5 tahun."/><meta property="og:locale" content="id_ID"/><link rel="icon" type="image/png" href="/assets/logo/santoso-favicon.png"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Santoso Aluminium","description":"Santoso Aluminium menyediakan pilihan pintu dan jendela aluminium dengan dukungan PT.WIGULI.","telephone":"+62895377124889","email":"santosoaluminium26@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Jl. Raya Capgawen, Perum Kwayangan","addressLocality":"Kedungwuni","addressRegion":"Jawa Tengah","postalCode":"51173","addressCountry":"ID"},"geo":{"@type":"GeoCoordinates","latitude":-6.968980,"longitude":109.657867}}</script><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><link href="/css/site.css" rel="stylesheet"/><style>
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom Keyframe Animations */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes pulseRipple {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(251, 120, 0, 0.65); }
+  70% { transform: scale(1); box-shadow: 0 0 0 18px rgba(251, 120, 0, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(251, 120, 0, 0); }
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes sheenSweep {
+  0% { transform: translateX(-150%) skewX(-20deg); }
+  100% { transform: translateX(250%) skewX(-20deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 5s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRipple 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.marquee-container {
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+}
+
+.marquee-content {
+  display: flex;
+  flex-shrink: 0;
+  min-width: 100%;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.marquee-container:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+.animated-mesh-bg {
+  background: linear-gradient(125deg, #0a1f44 0%, #00122d 40%, #153268 70%, #081938 100%);
+  background-size: 300% 300%;
+  animation: gradientFlow 12s ease infinite;
+}
+
+.sheen-glow {
+  position: relative;
+  overflow: hidden;
+}
+.sheen-glow::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 40%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+  animation: sheenSweep 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Nav Link Hover Underline effect */
+.nav-link-animated {
+  position: relative;
+}
+.nav-link-animated::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #fb7800;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateX(-50%);
+}
+.nav-link-animated:hover::after {
+  width: 80%;
+}
+
+/* Scroll reveal transition classes */
+.reveal-init {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal-init {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary":"#00081d","secondary":"#994700","tertiary-fixed":"#d8e2ff","inverse-surface":"#213145","tertiary-container":"#001e4c","error":"#ba1a1a","on-secondary-fixed":"#321200","on-primary":"#ffffff","background":"#f8f9ff","inverse-primary":"#b4c6f4","secondary-container":"#fb7800","surface":"#f8f9ff","on-tertiary-fixed-variant":"#2c4678","on-tertiary-fixed":"#001a43","on-tertiary":"#ffffff","outline-variant":"#c5c6cf","surface-container-low":"#eff4ff","outline":"#75777f","tertiary-fixed-dim":"#aec6ff","on-error":"#ffffff","on-background":"#0b1c30","surface-container-lowest":"#ffffff","on-tertiary-container":"#6f87be","surface-tint":"#4c5e86","on-secondary-container":"#592600","on-error-container":"#93000a","on-primary-fixed":"#041a3f","primary-fixed-dim":"#b4c6f4","surface-bright":"#f8f9ff","primary-fixed":"#d9e2ff","on-primary-container":"#7687b2","surface-container-high":"#dce9ff","primary":"#00081e","surface-container":"#e5eeff","surface-variant":"#d3e4fe","on-secondary":"#ffffff","primary-container":"#0a1f44","inverse-on-surface":"#eaf1ff","secondary-fixed-dim":"#ffb68b","on-primary-fixed-variant":"#34466d","secondary-fixed":"#ffdbc8","surface-container-highest":"#d3e4fe","on-surface-variant":"#44464e","on-surface":"#0b1c30","error-container":"#ffdad6","on-secondary-fixed-variant":"#753400","surface-dim":"#cbdbf5"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","space-sm":"0.5rem","margin":"3rem","margin-mobile":"1.25rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter":"1.5rem","gutter-mobile":"1rem","space-xs":"0.25rem"},fontFamily:{"label-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-md":["Inter"],"body-lg":["Inter"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-md":["Inter"],"label-lg":["Inter"],"body-sm":["Inter"]},fontSize:{"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-white">
+<!-- 1. INTRO / SKELETON BRAND LOADER -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center bg-primary pointer-events-none transition-opacity duration-700 ease-out" id="brand-loader">
+<div class="flex flex-col items-center gap-4 transition-transform duration-700 ease-out" id="loader-content">
+<div class="relative flex items-center justify-center">
+<div class="w-16 h-16 rounded-2xl bg-secondary-container/20 animate-ping absolute"></div>
+<div class="w-16 h-16 rounded-2xl bg-primary-container border border-secondary-container/40 flex items-center justify-center shadow-[0_0_30px_rgba(251,120,0,0.5)]">
+<span class="material-symbols-outlined text-secondary-container text-3xl animate-pulse">precision_manufacturing</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-surface-container-lowest font-bold uppercase tracking-widest text-lg">SANTOSO ALUMINIUM</span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container shadow-[0_0_8px_rgba(251,120,0,0.8)]"></span>
+</div>
+<div class="w-36 h-1 bg-surface-container-highest/20 rounded-full overflow-hidden mt-1">
+<div class="w-full h-full bg-secondary-container origin-left animate-[marqueeScroll_1.4s_ease-in-out_infinite]"></div>
+</div>
+</div>
+</div>
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_8px_rgba(10,31,68,0.06)]" id="main-nav"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="group flex items-center gap-space-xs" data-path="beranda" href="#"><img alt="Logo Santoso Aluminium" class="w-10 h-10 object-contain" src="/assets/logo/santoso-icon-transparent.png"/><span class="font-headline-sm text-headline-sm tracking-tight text-primary font-bold uppercase group-hover:text-secondary-container transition-colors">SANTOSO ALUMINIUM</span><span class="w-2.5 h-2.5 rounded-full bg-secondary-container inline-block shadow-[0_0_8px_rgba(251,120,0,0.6)] group-hover:scale-125 transition-transform"></span></a><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="bg-surface-container text-primary font-bold rounded-lg" id="nav-menu"><a aria-current="page" class="nav-link-animated px-3 py-2 transition-colors bg-surface-container text-primary font-bold rounded-lg" data-path="beranda" href="#">Beranda</a><a class="nav-link-animated px-3 py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors" data-path="tentang-kami" href="#tentang-kami">Tentang Kami</a><a class="nav-link-animated px-3 py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors" data-path="produk" href="#katalog-produk">Produk</a><a class="nav-link-animated px-3 py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors" data-path="layanan" href="#layanan">Layanan</a><a class="nav-link-animated px-3 py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors" data-path="portofolio" href="#portofolio">Portofolio</a><a class="nav-link-animated px-3 py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors" data-path="kontak" href="#estimasi-rab">Kontak</a></nav><div class="flex items-center gap-space-md"><a class="group relative inline-flex items-center justify-center px-5 py-2.5 bg-secondary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_4px_14px_rgba(251,120,0,0.35)] hover:shadow-[0_0_25px_rgba(251,120,0,0.45)] hover:bg-secondary hover:text-on-secondary transition-all transform hover:-translate-y-0.5 active:translate-y-0" data-path="kontak" href="#estimasi-rab"><span class="relative z-10 flex items-center gap-1.5">Hubungi Kami <span class="material-symbols-outlined text-sm transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></span></a><img alt="Logo Santoso Aluminium" class="w-8 h-8 rounded-full object-cover ring-2 ring-outline-variant/40 hover:ring-secondary-container transition-all" src="/assets/logo/santoso-icon-transparent.png"/></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO SECTION (50/50 Split Precision Architectural Grid) -->
+<section class="relative w-full bg-surface-container-lowest overflow-hidden py-12 lg:py-20" id="beranda">
+<!-- Subtle Blueprint Grid Vector Background -->
+<div class="absolute inset-0 pointer-events-none opacity-[0.035] bg-[radial-gradient(#0a1f44_1px,transparent_1px)] [background-size:24px_24px]"></div>
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Left Column: Precision Headline & Technical Authority -->
+<div class="lg:col-span-6 flex flex-col items-start space-y-6 reveal-item">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-container/10 text-secondary-container font-label-sm text-label-sm uppercase tracking-wider transition-transform duration-300 hover:scale-105 cursor-default">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+            SANTOSO ALUMINIUM
+          </div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight leading-tight">
+            Solusi Pintu &amp; Jendela Aluminium
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+            Santoso Aluminium menghadirkan pilihan pintu dan jendela aluminium, didukung oleh <strong class="text-primary font-semibold">PT.WIGULI</strong>.
+          </p>
+<!-- Dual CTAs with Magnetic Hover Glow -->
+<div class="flex flex-wrap items-center gap-4 pt-2 w-full sm:w-auto">
+<a class="group inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-secondary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_16px_rgba(251,120,0,0.35)] hover:shadow-[0_0_25px_rgba(251,120,0,0.45)] hover:bg-secondary hover:text-on-secondary transition-all transform hover:-translate-y-1 hover:scale-105 active:translate-y-0" href="#estimasi-rab">
+<span>Konsultasi Produk</span>
+<span class="material-symbols-outlined text-lg transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
+</a>
+<a class="group inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-surface-container-low text-primary font-label-lg text-label-lg hover:bg-surface-container transition-all transform hover:-translate-y-0.5 active:translate-y-0 hover:shadow-md" href="#katalog-produk">
+<span class="material-symbols-outlined text-lg text-secondary-container transition-transform duration-300 group-hover:rotate-12">grid_view</span>
+<span>Lihat Produk</span>
+</a>
+</div>
+<!-- Trust Badges & Rating -->
+<div class="pt-6 w-full">
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low transition-all duration-300 hover:bg-surface-container hover:scale-105 hover:shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-xl">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Garansi 5 Tahun</span>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low transition-all duration-300 hover:bg-surface-container hover:scale-105 hover:shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-xl">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Produk Aluminium</span>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low transition-all duration-300 hover:bg-surface-container hover:scale-105 hover:shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-xl">view_in_ar</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Untuk Hunian &amp; Komersial</span>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low transition-all duration-300 hover:bg-surface-container hover:scale-105 hover:shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-xl">workspace_premium</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Pintu &amp; Jendela</span>
+</div>
+</div>
+<div class="flex items-center gap-3"><span class="font-label-md text-primary font-bold">Didukung oleh PT.WIGULI</span></div>
+</div>
+</div>
+<!-- Right Column: Hero Visual with Interactive Parallax Tilt & Floating Badges -->
+<div class="lg:col-span-6 relative reveal-item" id="hero-tilt-wrapper">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl bg-surface-container transition-transform duration-500 ease-out group" id="hero-tilt-container">
+<img class="w-full h-[480px] lg:h-[540px] object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Foto utama Santoso Aluminium" src="/assets/hero/wiguli-home.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent pointer-events-none"></div>
+<!-- Floating Glassmorphic Stat Card with Smooth Float Keyframe -->
+<div class="absolute bottom-6 left-6 right-6 sm:right-auto sm:max-w-xs p-5 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-xl flex items-center gap-4 animate-float-slow hover:shadow-2xl transition-all border border-surface-container-lowest/60">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-on-primary shadow-md shrink-0">
+<span class="material-symbols-outlined text-2xl">precision_manufacturing</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary font-extrabold leading-none">5 Tahun</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Garansi produk</p>
+</div>
+</div>
+<!-- Floating Top Right CNC Spec Notch with Subtle Bobbing -->
+<div class="absolute top-6 right-6 px-3.5 py-2 rounded-lg bg-primary-container/90 text-surface-container-lowest backdrop-blur-sm shadow-md flex items-center gap-2 animate-float-reverse border border-primary-container">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-semibold">Didukung PT.WIGULI</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: PILIHAN PRODUK & GARANSI -->
+<section class="w-full bg-surface-container-low py-12">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="bg-surface-container-lowest rounded-2xl p-8 lg:p-10 shadow-sm reveal-item">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8 divide-y lg:divide-y-0 lg:divide-x divide-outline-variant/30">
+<div class="flex flex-col items-center text-center px-4"><span class="font-headline-xl text-secondary-container font-extrabold">Pintu</span><span class="font-label-lg text-primary font-bold mt-1">Aluminium</span><span class="font-body-sm text-on-surface-variant mt-0.5">Pilihan model</span></div>
+<div class="flex flex-col items-center text-center px-4 pt-6 lg:pt-0"><span class="font-headline-xl text-secondary-container font-extrabold">Jendela</span><span class="font-label-lg text-primary font-bold mt-1">Aluminium</span><span class="font-body-sm text-on-surface-variant mt-0.5">Pilihan seri</span></div>
+<div class="flex flex-col items-center text-center px-4 pt-6 lg:pt-0"><span class="font-headline-xl text-secondary-container font-extrabold">5</span><span class="font-label-lg text-primary font-bold mt-1">Tahun Garansi</span><span class="font-body-sm text-on-surface-variant mt-0.5">Produk Santoso Aluminium</span></div>
+<div class="flex flex-col items-center text-center px-4 pt-6 lg:pt-0"><span class="font-headline-xl text-secondary-container font-extrabold">Ruang</span><span class="font-label-lg text-primary font-bold mt-1">Hunian &amp; Komersial</span><span class="font-body-sm text-on-surface-variant mt-0.5">Pilihan sesuai kebutuhan</span></div>
+</div>
+<div class="mt-10 pt-6 border-t border-outline-variant/30">
+<p class="text-center font-label-sm text-outline uppercase tracking-wider mb-6 font-semibold">Santoso Aluminium &bull; Didukung oleh PT.WIGULI</p>
+<div class="marquee-container py-2"><div class="marquee-content gap-12 items-center text-on-surface-variant">
+<div class="font-bold text-sm tracking-wider uppercase opacity-80">Jendela bukaan luar</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Jendela geser</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Pintu geser</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Pintu ayun</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Sun room</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Partisi kaca</div>
+</div><div aria-hidden="true" class="marquee-content gap-12 items-center text-on-surface-variant">
+<div class="font-bold text-sm tracking-wider uppercase opacity-80">Jendela bukaan luar</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Jendela geser</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Pintu geser</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Pintu ayun</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Sun room</div><div class="font-bold text-sm tracking-wider uppercase opacity-80">Partisi kaca</div>
+</div></div></div>
+</div></div></div></section>
+<!-- SECTION 3: ABOUT / TENTANG KAMI -->
+<section class="w-full bg-surface py-20" id="tentang-kami">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Visual Composition Collage with Hover Depth -->
+<div class="lg:col-span-6 relative reveal-item">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="rounded-2xl overflow-hidden shadow-md h-64 bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Produk jendela geser aluminium Santoso Aluminium" src="/assets/products/w868-sliding.jpg"/>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-md h-44 bg-surface-container-high p-6 flex flex-col justify-between hover:-translate-y-1 hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-secondary-container text-3xl">build_circle</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold">Pilihan Produk</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pintu, jendela, dan partisi aluminium</p>
+</div>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="rounded-2xl overflow-hidden shadow-md h-44 bg-primary-container p-6 text-on-primary flex flex-col justify-between hover:-translate-y-1 hover:shadow-lg transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Garansi Produk</span>
+<span class="material-symbols-outlined text-secondary-container">shield</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md font-bold text-surface-container-lowest">5 Tahun</p>
+<p class="font-body-sm text-body-sm text-surface-variant">Garansi produk Santoso Aluminium</p>
+</div>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-md h-64 bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Proyek Grand Wisata Santoso Aluminium" src="/assets/portfolio/grand-wisata.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Narrative Content & Core Values -->
+<div class="lg:col-span-6 flex flex-col space-y-6 reveal-item">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/10 text-secondary-container font-label-sm text-label-sm uppercase tracking-wider w-fit">
+            Tentang Santoso Aluminium
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-extrabold tracking-tight">
+            Solusi Pintu &amp; Jendela Aluminium untuk Berbagai Kebutuhan
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Santoso Aluminium menghadirkan pilihan pintu dan jendela aluminium dengan dukungan PT.WIGULI.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Tersedia pilihan jendela, pintu geser, sun room, dan partisi kaca. Produk Santoso Aluminium dilengkapi garansi 5 tahun.
+          </p>
+<!-- 3 Key Pillars with Interactive Hover State -->
+<div class="space-y-4 pt-4">
+<div class="flex items-start gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md hover:-translate-x-1 border-l-4 border-transparent hover:border-secondary-container transition-all">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/10 text-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">straighten</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Ragam Produk</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pilihan pintu, jendela, sun room, dan partisi.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md hover:-translate-x-1 border-l-4 border-transparent hover:border-secondary-container transition-all">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/10 text-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">pest_control</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Hunian &amp; Komersial</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Solusi aluminium untuk beragam kebutuhan ruang.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md hover:-translate-x-1 border-l-4 border-transparent hover:border-secondary-container transition-all">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/10 text-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Garansi 5 Tahun</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Dukungan garansi untuk produk Santoso Aluminium.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: PRODUCTS / KATALOG PRODUK -->
+<section class="w-full bg-surface-container-low py-20" id="katalog-produk"><div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal-item"><div><div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/10 text-secondary-container font-label-sm uppercase tracking-wider mb-3">Katalog Santoso Aluminium &bull; Garansi 5 Tahun</div><h2 class="font-headline-lg text-primary font-extrabold tracking-tight">Pilihan Pintu &amp; Jendela Aluminium</h2></div><p class="font-body-md text-on-surface-variant max-w-md mt-4 md:mt-0">Pilih seri sesuai kebutuhan ruang. Santoso Aluminium didukung oleh PT.WIGULI.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Jendela luar aluminium seri W121" src="/assets/products/w121-window.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W121 Seri</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Jendela luar dengan desain triple sealing dan ukuran yang dapat disesuaikan.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Kaca 5+20A+5 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil 121 mm</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w121">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Jendela geser W120 Push Pull" src="/assets/products/w120-push-pull.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W120 Push Pull</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Sistem jendela geser push-pull dengan pilihan ukuran sesuai kebutuhan proyek.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Kaca 5+12A+5 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil 120 mm</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w120">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Partisi kaca aluminium seri W102" src="/assets/products/w102-partition.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W102 Partisi</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Sistem partisi untuk ruang residensial dan komersial.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Kaca tempered 8 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Pilihan 10/12 mm</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w102">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Sun room aluminium dan kaca" src="/assets/products/sun-room.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">Sun Room Series</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Perluasan ruang dengan integrasi alam dan pencahayaan alami.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Rancangan sesuai proyek</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=sun-room">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Jendela geser aluminium seri W868" src="/assets/products/w868-sliding.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W868 Seri</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Jendela geser dengan pilihan kaca tunggal atau ganda.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil 86 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Tebal 1,2 mm</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w868">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Jendela aluminium seri W60 dengan seal EPDM" src="/assets/products/w60-window.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W60 Seri</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Jendela dengan seal EPDM untuk mendukung insulasi suara dan ketahanan cuaca.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Kaca tempered 5 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil 60 mm</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w60">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Jendela geser aluminium seri W95-140" src="/assets/products/w95-140-sliding.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W95-140 Seri</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Jendela geser dengan pilihan kaca tunggal atau ganda.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil 65 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Pilihan warna</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w95-140">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Jendela aluminium seri W85" src="/assets/products/w85-window.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W85 Seri</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Jendela dengan desain garis sederhana dan ukuran yang dapat disesuaikan.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil 85 mm</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Kaca 5+15A+5 mm</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w85">Lihat spesifikasi &rarr;</a></div></div>
+<div class="reveal-item group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col"><div class="h-2 w-full bg-secondary-container transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div><div class="h-56 overflow-hidden bg-surface-container relative"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Partisi aluminium seri W35" src="/assets/products/w35-partition.jpg"/></div><div class="p-6 flex flex-col flex-1"><h3 class="font-headline-sm text-primary font-bold mb-2">W35 Partisi</h3><p class="font-body-sm text-on-surface-variant mb-4 flex-1">Partisi aluminium berprofil ramping dengan opsi pintu ayun.</p><div class="flex flex-wrap gap-2 mb-6"><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Kaca tempered</span><span class="px-2 py-1 bg-surface-container font-label-sm rounded">Profil ramping</span></div><a class="font-label-md text-secondary-container font-bold hover:text-secondary" href="/detail-produk.html?slug=w35">Lihat spesifikasi &rarr;</a></div></div>
+</div></div></section>
+<!-- SECTION 5: SERVICES / LAYANAN FABRIKASI TERPADU -->
+<section class="w-full bg-surface py-20" id="layanan">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16 reveal-item">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-secondary-container/10 text-secondary-container font-label-sm text-label-sm uppercase tracking-wider mb-3">
+          Layanan Santoso Aluminium
+        </div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-extrabold tracking-tight">
+          Layanan Produk Santoso Aluminium
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+          Santoso Aluminium melayani kebutuhan pintu dan jendela aluminium dengan dukungan PT.WIGULI.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Step 1 -->
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative flex flex-col group border border-transparent hover:border-secondary-container/30">
+<span class="absolute top-6 right-6 font-headline-md text-headline-md font-extrabold text-surface-container-high group-hover:text-secondary-container/40 transition-colors">01</span>
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/10 text-secondary-container flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">view_in_ar</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-3">Konsultasi Kebutuhan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Sampaikan kebutuhan pintu dan jendela aluminium Anda.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative flex flex-col group border border-transparent hover:border-secondary-container/30" style="transition-delay: 100ms;">
+<span class="absolute top-6 right-6 font-headline-md text-headline-md font-extrabold text-surface-container-high group-hover:text-secondary-container/40 transition-colors">02</span>
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/10 text-secondary-container flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-3">Pemilihan Produk</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Pilih seri produk sesuai kebutuhan ruang dan proyek.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative flex flex-col group border border-transparent hover:border-secondary-container/30" style="transition-delay: 200ms;">
+<span class="absolute top-6 right-6 font-headline-md text-headline-md font-extrabold text-surface-container-high group-hover:text-secondary-container/40 transition-colors">03</span>
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/10 text-secondary-container flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">engineering</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-3">Dukungan PT.WIGULI</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Santoso Aluminium didukung oleh PT.WIGULI.
+          </p>
+</div>
+<!-- Step 4 -->
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative flex flex-col group border border-transparent hover:border-secondary-container/30" style="transition-delay: 300ms;">
+<span class="absolute top-6 right-6 font-headline-md text-headline-md font-extrabold text-surface-container-high group-hover:text-secondary-container/40 transition-colors">04</span>
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/10 text-secondary-container flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-3">Garansi 5 Tahun</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Produk Santoso Aluminium dilengkapi garansi 5 tahun.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: WHY CHOOSE US / KEUNGGULAN KOMPETITIF -->
+<section class="w-full bg-surface-container-low py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="reveal-item bg-primary rounded-3xl p-10 lg:p-16 text-on-primary relative overflow-hidden shadow-2xl sheen-glow">
+<!-- Background subtle tech geometry & flowing glow -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-2xl mb-12">
+<span class="px-3.5 py-1.5 rounded-full bg-secondary-container text-on-primary font-label-sm text-label-sm uppercase tracking-wider inline-block mb-3">
+            Keunggulan Santoso Aluminium
+          </span>
+<h2 class="font-headline-lg text-headline-lg font-extrabold tracking-tight text-surface-container-lowest">
+            Mengapa Memilih Santoso Aluminium?
+          </h2>
+<p class="font-body-md text-body-md text-surface-variant mt-3">
+            Pilihan produk aluminium yang didukung oleh PT.WIGULI.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
+<div class="p-6 rounded-2xl bg-primary-container/60 backdrop-blur-md hover:bg-primary-container/90 hover:-translate-y-1 transition-all border border-surface-container-lowest/10">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary-container text-2xl font-bold">check_circle</span>
+<h4 class="font-label-lg text-label-lg font-bold text-surface-container-lowest">Ragam Produk</h4>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant">
+              Pilihan pintu, jendela, sun room, dan partisi aluminium.
+            </p>
+</div>
+<div class="p-6 rounded-2xl bg-primary-container/60 backdrop-blur-md hover:bg-primary-container/90 hover:-translate-y-1 transition-all border border-surface-container-lowest/10">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary-container text-2xl font-bold">check_circle</span>
+<h4 class="font-label-lg text-label-lg font-bold text-surface-container-lowest">Pilihan Seri</h4>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant">
+              Spesifikasi dan fitur bervariasi menurut seri produk.
+            </p>
+</div>
+<div class="p-6 rounded-2xl bg-primary-container/60 backdrop-blur-md hover:bg-primary-container/90 hover:-translate-y-1 transition-all border border-surface-container-lowest/10">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary-container text-2xl font-bold">check_circle</span>
+<h4 class="font-label-lg text-label-lg font-bold text-surface-container-lowest">Hunian &amp; Komersial</h4>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant">
+              Pilihan produk untuk beragam kebutuhan ruang.
+            </p>
+</div>
+<div class="p-6 rounded-2xl bg-primary-container/60 backdrop-blur-md hover:bg-primary-container/90 hover:-translate-y-1 transition-all border border-surface-container-lowest/10">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary-container text-2xl font-bold">check_circle</span>
+<h4 class="font-label-lg text-label-lg font-bold text-surface-container-lowest">Garansi 5 Tahun</h4>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant">
+              Produk Santoso Aluminium dilengkapi garansi 5 tahun.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: PORTOFOLIO SANTOSO ALUMINIUM -->
+<section class="w-full bg-surface py-20" id="portofolio"><div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 reveal-item"><div><div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/10 text-secondary-container font-label-sm uppercase tracking-wider mb-3">Portofolio Santoso Aluminium</div><h2 class="font-headline-lg text-primary font-extrabold tracking-tight">Proyek Hunian &amp; Komersial</h2><p class="font-body-md text-on-surface-variant mt-2">Pilihan proyek Santoso Aluminium, didukung oleh PT.WIGULI.</p></div>
+<div class="flex flex-wrap items-center gap-2 mt-4 md:mt-0" id="portfolio-tabs"><button class="portfolio-filter-btn px-4 py-2 rounded-xl bg-primary text-on-primary font-label-sm font-semibold" data-category="all" type="button">Semua</button><button class="portfolio-filter-btn px-4 py-2 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm font-semibold" data-category="residensial" type="button">Residensial</button><button class="portfolio-filter-btn px-4 py-2 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm font-semibold" data-category="komersial" type="button">Komersial &amp; Kantor</button></div></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="portfolio-grid">
+<div class="portfolio-card reveal-item group relative rounded-2xl overflow-hidden shadow-md bg-surface-container h-96 transition-transform duration-500 hover:-translate-y-2 hover:shadow-2xl" data-cat="residensial"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Proyek Grand Wisata Santoso Aluminium dengan seri W60" src="/assets/portfolio/grand-wisata.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent group-hover:from-secondary-container/90 group-hover:via-primary/70 transition-all duration-500 flex flex-col justify-end p-8 text-on-primary"><div class="flex items-center gap-2 mb-2"><span class="px-2.5 py-1 rounded bg-secondary-container text-on-primary font-label-sm">Residensial</span></div><h3 class="font-headline-md font-bold text-surface-container-lowest mb-2">Grand Wisata</h3><p class="font-body-sm text-surface-variant line-clamp-2 mb-4">Jendela aluminium seri W60 untuk proyek residensial.</p><a class="inline-flex items-center gap-2 text-surface-container-lowest font-label-md font-bold hover:underline" href="/studi-kasus.html?slug=grand-wisata">Lihat proyek &rarr;</a></div></div>
+<div class="portfolio-card reveal-item group relative rounded-2xl overflow-hidden shadow-md bg-surface-container h-96 transition-transform duration-500 hover:-translate-y-2 hover:shadow-2xl" data-cat="residensial"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Proyek residensial Lippo Cikarang Santoso Aluminium" src="/assets/portfolio/lippo-cikarang.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent group-hover:from-secondary-container/90 group-hover:via-primary/70 transition-all duration-500 flex flex-col justify-end p-8 text-on-primary"><div class="flex items-center gap-2 mb-2"><span class="px-2.5 py-1 rounded bg-secondary-container text-on-primary font-label-sm">Residensial</span></div><h3 class="font-headline-md font-bold text-surface-container-lowest mb-2">Lippo Cikarang</h3><p class="font-body-sm text-surface-variant line-clamp-2 mb-4">Solusi aluminium untuk kebutuhan hunian.</p><a class="inline-flex items-center gap-2 text-surface-container-lowest font-label-md font-bold hover:underline" href="/studi-kasus.html?slug=lippo-cikarang">Lihat proyek &rarr;</a></div></div>
+<div class="portfolio-card reveal-item group relative rounded-2xl overflow-hidden shadow-md bg-surface-container h-96 transition-transform duration-500 hover:-translate-y-2 hover:shadow-2xl" data-cat="komersial"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Proyek kantor dan komersial Santoso Aluminium" src="/assets/portfolio/commercial-office.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent group-hover:from-secondary-container/90 group-hover:via-primary/70 transition-all duration-500 flex flex-col justify-end p-8 text-on-primary"><div class="flex items-center gap-2 mb-2"><span class="px-2.5 py-1 rounded bg-secondary-container text-on-primary font-label-sm">Komersial &amp; Kantor</span></div><h3 class="font-headline-md font-bold text-surface-container-lowest mb-2">Formal Corporate</h3><p class="font-body-sm text-surface-variant line-clamp-2 mb-4">Penerapan produk aluminium untuk ruang komersial dan kantor.</p><a class="inline-flex items-center gap-2 text-surface-container-lowest font-label-md font-bold hover:underline" href="/studi-kasus.html?slug=formal-corporate">Lihat proyek &rarr;</a></div></div>
+<div class="portfolio-card reveal-item group relative rounded-2xl overflow-hidden shadow-md bg-surface-container h-96 transition-transform duration-500 hover:-translate-y-2 hover:shadow-2xl" data-cat="komersial"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Proyek komersial dan gaya hidup Santoso Aluminium" src="/assets/portfolio/commercial-lifestyle.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent group-hover:from-secondary-container/90 group-hover:via-primary/70 transition-all duration-500 flex flex-col justify-end p-8 text-on-primary"><div class="flex items-center gap-2 mb-2"><span class="px-2.5 py-1 rounded bg-secondary-container text-on-primary font-label-sm">Komersial &amp; Gaya Hidup</span></div><h3 class="font-headline-md font-bold text-surface-container-lowest mb-2">Commercial Lifestyle</h3><p class="font-body-sm text-surface-variant line-clamp-2 mb-4">Penerapan produk aluminium untuk ruang komersial dan gaya hidup.</p><a class="inline-flex items-center gap-2 text-surface-container-lowest font-label-md font-bold hover:underline" href="/studi-kasus.html?slug=commercial-lifestyle">Lihat proyek &rarr;</a></div></div>
+</div></div></section>
+<!-- SECTION 8: KEUNGGULAN SANTOSO ALUMINIUM -->
+<section class="w-full bg-surface-container-low py-20"><div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-12 reveal-item"><div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/10 text-secondary-container font-label-sm uppercase tracking-wider mb-3">Informasi Produk</div><h2 class="font-headline-lg text-primary font-extrabold tracking-tight">Pilihan untuk Beragam Kebutuhan</h2><p class="font-body-md text-on-surface-variant mt-3">Santoso Aluminium, didukung oleh PT.WIGULI.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"><span class="material-symbols-outlined text-secondary-container text-3xl">door_front</span><h3 class="font-headline-sm text-primary font-bold mt-4 mb-2">Pintu &amp; Jendela</h3><p class="font-body-sm text-on-surface-variant leading-relaxed">Beragam seri pintu dan jendela aluminium untuk hunian maupun ruang komersial.</p></div>
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"><span class="material-symbols-outlined text-secondary-container text-3xl">tune</span><h3 class="font-headline-sm text-primary font-bold mt-4 mb-2">Pilihan Seri Produk</h3><p class="font-body-sm text-on-surface-variant leading-relaxed">Spesifikasi produk tersedia sesuai seri dan kebutuhan proyek.</p></div>
+<div class="reveal-item p-8 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"><span class="material-symbols-outlined text-secondary-container text-3xl">verified</span><h3 class="font-headline-sm text-primary font-bold mt-4 mb-2">Garansi 5 Tahun</h3><p class="font-body-sm text-on-surface-variant leading-relaxed">Produk Santoso Aluminium dilengkapi garansi 5 tahun.</p></div>
+</div></div></section>
+<!-- SECTION 8.5: FAQ PRODUK -->
+<section class="w-full bg-surface py-16"><div class="max-w-4xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-10 reveal-item"><span class="font-label-sm text-secondary-container uppercase tracking-wider font-bold">Informasi Produk</span><h3 class="font-headline-md text-primary font-bold mt-1">Pertanyaan yang Sering Diajukan</h3></div>
+<div class="space-y-3 reveal-item" id="faq-accordion">
+<div class="faq-item rounded-xl bg-surface-container-lowest border border-outline-variant/30 overflow-hidden"><button class="faq-toggle w-full p-5 text-left flex items-center justify-between font-label-lg text-primary font-bold focus:outline-none" type="button"><span>Produk aluminium apa yang tersedia?</span><span class="material-symbols-outlined faq-icon text-secondary-container transition-transform duration-300">expand_more</span></button><div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-5"><p class="font-body-sm text-on-surface-variant pb-5">Tersedia jendela, pintu geser, sun room, dan partisi kaca dari Santoso Aluminium.</p></div></div>
+<div class="faq-item rounded-xl bg-surface-container-lowest border border-outline-variant/30 overflow-hidden"><button class="faq-toggle w-full p-5 text-left flex items-center justify-between font-label-lg text-primary font-bold focus:outline-none" type="button"><span>Apakah ukuran dan warna dapat disesuaikan?</span><span class="material-symbols-outlined faq-icon text-secondary-container transition-transform duration-300">expand_more</span></button><div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-5"><p class="font-body-sm text-on-surface-variant pb-5">Ukuran dan pilihan warna bervariasi menurut seri produk. Hubungi Santoso Aluminium untuk memastikan spesifikasi dan ketersediaan.</p></div></div>
+<div class="faq-item rounded-xl bg-surface-container-lowest border border-outline-variant/30 overflow-hidden"><button class="faq-toggle w-full p-5 text-left flex items-center justify-between font-label-lg text-primary font-bold focus:outline-none" type="button"><span>Apa spesifikasi seri W60?</span><span class="material-symbols-outlined faq-icon text-secondary-container transition-transform duration-300">expand_more</span></button><div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-5"><p class="font-body-sm text-on-surface-variant pb-5">Seri W60 menggunakan kaca tempered 5 mm, seal karet EPDM, profil 60 mm, serta pilihan warna hitam, putih, dan abu-abu.</p></div></div>
+<div class="faq-item rounded-xl bg-surface-container-lowest border border-outline-variant/30 overflow-hidden"><button class="faq-toggle w-full p-5 text-left flex items-center justify-between font-label-lg text-primary font-bold focus:outline-none" type="button"><span>Apakah produk Santoso Aluminium memiliki garansi?</span><span class="material-symbols-outlined faq-icon text-secondary-container transition-transform duration-300">expand_more</span></button><div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-5"><p class="font-body-sm text-on-surface-variant pb-5">Produk Santoso Aluminium dilengkapi garansi 5 tahun.</p></div></div>
+</div></div></section>
+<!-- SECTION 9: CTA BANNER (Mesh Shimmering Background & Magnetic CTAs) -->
+<section class="w-full animated-mesh-bg text-surface-container-lowest py-20 relative overflow-hidden sheen-glow">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 text-center flex flex-col items-center reveal-item">
+<span class="px-4 py-1.5 rounded-full bg-secondary-container text-on-primary font-label-sm text-label-sm uppercase tracking-wider mb-6 shadow-md">
+        Hubungi Santoso Aluminium
+      </span>
+<h2 class="font-headline-xl text-headline-xl font-extrabold tracking-tight max-w-3xl leading-tight">
+        Diskusikan Kebutuhan Pintu &amp; Jendela Aluminium
+      </h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl mt-4 mb-8">
+        Tanyakan katalog, ukuran, dan ketersediaan produk kepada tim Santoso Aluminium.
+      </p>
+<div class="flex flex-wrap items-center justify-center gap-4">
+<a class="group inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-secondary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_20px_rgba(251,120,0,0.4)] hover:shadow-[0_0_30px_rgba(251,120,0,0.6)] hover:bg-secondary hover:text-on-secondary transition-all transform hover:-translate-y-1 hover:scale-105 active:translate-y-0" href="https://wa.me/62895377124889" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-2xl transition-transform duration-300 group-hover:rotate-12">chat</span>
+<span>Chat WhatsApp Santoso Aluminium</span>
+</a>
+<a class="group inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-surface-container-lowest/10 hover:bg-surface-container-lowest/25 text-surface-container-lowest font-label-lg text-label-lg backdrop-blur-md transition-all border border-surface-container-lowest/20 hover:scale-105 active:translate-y-0" href="tel:+62895377124889">
+<span class="material-symbols-outlined text-xl transition-transform duration-300 group-hover:scale-110">call</span>
+<span>Telepon Santoso Aluminium</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SECTION 10: CONTACT & ESTIMASI RAB CEPAT -->
+<section class="w-full bg-surface py-20" id="estimasi-rab">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+<!-- Left: Quick Interactive Estimate Form with Feedback & Ring Focus -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-8 lg:p-10 rounded-2xl shadow-sm reveal-item">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-secondary-container uppercase tracking-wider font-bold">Konsultasi Produk</span>
+<h3 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">Permintaan Informasi &amp; Estimasi Biaya</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Isi data kebutuhan produk Anda. Tim Santoso Aluminium akan menghubungi untuk menindaklanjuti permintaan.
+            </p>
+</div>
+<form class="space-y-5" id="rab-form">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Nama Lengkap *</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary-container outline-none shadow-sm transition-all" name="name" placeholder="Nama Anda" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Nomor WhatsApp *</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary-container outline-none shadow-sm transition-all" name="whatsapp" placeholder="Contoh: 0812XXXXXXXX" required="" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Jenis Kebutuhan Proyek *</label>
+<select class="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary-container outline-none shadow-sm transition-all" name="projectType">
+<option value="jendela">Jendela aluminium</option>
+<option value="pintu">Pintu geser atau ayun</option>
+<option value="sun-room">Sun room</option>
+<option value="partisi">Partisi kaca</option>
+<option value="lainnya">Kebutuhan lainnya</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Ukuran / Lokasi / Catatan Kebutuhan</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary-container outline-none shadow-sm transition-all" name="notes" placeholder="Sebutkan perkiraan luas (m2), jumlah unit bukaan, atau lokasi kota proyek..." rows="4"></textarea>
+</div>
+<button class="group w-full py-4 rounded-xl bg-secondary-container text-on-primary font-label-lg text-label-lg font-bold shadow-[0_4px_16px_rgba(251,120,0,0.35)] hover:bg-secondary hover:text-on-secondary hover:shadow-[0_0_25px_rgba(251,120,0,0.45)] transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2" id="submit-btn" type="submit">
+<span>Kirim Permintaan Informasi</span>
+<span class="material-symbols-outlined text-lg transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
+</button>
+<div class="hidden p-3 rounded-lg bg-green-50 text-green-800 text-sm font-semibold text-center border border-green-200 transition-all" id="form-success-banner">
+  Terima kasih. Permintaan Anda telah diterima dan akan ditindaklanjuti oleh Santoso Aluminium.
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-2">Data digunakan untuk menindaklanjuti permintaan Anda.</p>
+</form>
+</div>
+<!-- Right: Workshop, Office & Map Info -->
+<div class="lg:col-span-5 flex flex-col justify-between space-y-8 reveal-item">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-container uppercase tracking-wider font-bold">Kontak &amp; Lokasi</span>
+<h3 class="font-headline-md text-headline-md text-primary font-bold mt-1">Alamat &amp; Lokasi Santoso Aluminium</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 mb-6">
+              Hubungi Santoso Aluminium untuk informasi produk dan ketersediaan.
+            </p>
+<div class="space-y-4">
+<div class="flex items-start gap-4 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-secondary-container mt-1">factory</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Alamat Santoso Aluminium</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2MJ5+955, Jl. Raya Capgawen, Perum Kwayangan, Kedungwuni Timur, Kabupaten Pekalongan, Jawa Tengah 51173</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-secondary-container mt-1">location_city</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Nomor WhatsApp &amp; Telepon</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">+62 895-3771-24889</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-secondary-container mt-1">schedule</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Email Santoso Aluminium</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant"><a href="mailto:santosoaluminium26@gmail.com">santosoaluminium26@gmail.com</a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Workshop Map Card Preview -->
+<div class="rounded-2xl overflow-hidden shadow-sm bg-surface-container relative group hover:shadow-md transition-shadow">
+<div class="w-full h-48 bg-cover bg-center bg-surface-dim flex items-center justify-center relative overflow-hidden" data-location="-6.968980, 109.657867" style="background:linear-gradient(135deg,#0a1f44,#153268)">
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[1px] group-hover:backdrop-blur-none transition-all"></div>
+<div class="relative z-10 flex flex-col items-center text-center p-4">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-1 animate-bounce">location_on</span>
+<span class="font-label-md text-primary font-bold bg-surface-container-lowest/90 px-3 py-1 rounded-full shadow">Lokasi Santoso Aluminium - Kedungwuni</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container-lowest flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+                Kabupaten Pekalongan, Jawa Tengah
+              </span>
+<a class="group font-label-sm text-label-sm text-secondary-container font-semibold hover:underline flex items-center gap-1" href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.968980%2C109.657867" rel="noopener" target="_blank">Buka Navigasi GPS <span class="material-symbols-outlined text-xs group-hover:translate-x-0.5 transition-transform">open_in_new</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main>
+<!-- FLOATING WHATSAPP BUTTON WITH PULSE RIPPLE & TOOLTIP -->
+<div class="fixed bottom-6 right-6 z-40 flex items-center group">
+<span class="mr-3 px-3 py-1.5 bg-primary text-white text-xs font-semibold rounded-lg shadow-lg opacity-0 translate-x-3 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
+    Konsultasi WhatsApp Sekarang
+  </span>
+<a aria-label="Hubungi WhatsApp Kami" class="relative w-14 h-14 rounded-full bg-secondary-container text-on-primary flex items-center justify-center shadow-[0_4px_20px_rgba(251,120,0,0.5)] hover:bg-secondary hover:scale-110 active:scale-95 transition-all duration-300 animate-pulse-ring" href="https://wa.me/62895377124889" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</a>
+</div>
+<footer class="w-full bg-primary-container text-surface-container-high py-16 shadow-[0_-2px_12px_rgba(10,31,68,0.12)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-12"><div><div class="flex items-center gap-space-xs mb-4"><span class="font-headline-sm text-headline-sm text-surface-container-lowest font-bold uppercase tracking-tight">SANTOSO ALUMINIUM</span><span class="w-2 h-2 rounded-full bg-secondary-container inline-block"></span></div><p class="font-body-sm text-body-sm text-surface-variant leading-relaxed mb-6">Santoso Aluminium menyediakan pilihan pintu dan jendela aluminium. Didukung oleh PT.WIGULI.</p><div class="flex flex-wrap items-center gap-space-xs"><span class="inline-flex items-center px-2.5 py-1 rounded bg-surface-container-lowest/10 text-surface-container-lowest font-label-sm text-label-sm tracking-wider uppercase">Didukung PT.WIGULI</span><span class="inline-flex items-center px-2.5 py-1 rounded bg-surface-container-lowest/10 text-surface-container-lowest font-label-sm text-label-sm tracking-wider uppercase">Santoso Aluminium</span></div></div><div><h4 class="font-headline-sm text-body-lg text-surface-container-lowest font-semibold mb-4 tracking-normal">Tautan Cepat</h4><ul class="space-y-2.5"><li class="leading-none"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="beranda" href="#beranda">Beranda</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="tentang-kami" href="#tentang-kami">Tentang Kami</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="produk" href="#katalog-produk">Katalog Produk</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="layanan" href="#layanan">Layanan Fabrikasi</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="portofolio" href="#portofolio">Portofolio Proyek</a></li></ul></div><div><h4 class="font-headline-sm text-body-lg text-surface-container-lowest font-semibold mb-4 tracking-normal">Informasi Kontak</h4><ul class="space-y-3 font-body-sm text-body-sm text-surface-variant"><li class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-secondary-container mt-0.5">location_on</span><span>2MJ5+955, Jl. Raya Capgawen, Perum Kwayangan, Kedungwuni Timur, Kabupaten Pekalongan, Jawa Tengah 51173</span></li><li class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary-container">call</span><span>+62 895-3771-24889</span></li><li class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary-container">mail</span><span>santosoaluminium26@gmail.com</span></li></ul></div><div><h4 class="font-headline-sm text-body-lg text-surface-container-lowest font-semibold mb-4 tracking-normal">Buletin Industri</h4><p class="font-body-sm text-body-sm text-surface-variant mb-4">Dapatkan informasi pembaruan spesifikasi teknis dan tren aluminium arsitektural.</p><form class="flex flex-col sm:flex-row gap-space-xs" action="mailto:santosoaluminium26@gmail.com?subject=Permintaan%20Informasi%20Produk" method="post" enctype="text/plain"><input class="px-4 py-2.5 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm outline-none focus:bg-surface-bright flex-1" name="Email" placeholder="Alamat surel Anda" type="email" required/><button class="px-4 py-2.5 rounded-xl bg-secondary-container text-on-primary font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-all flex items-center justify-center gap-1 shadow-[0_4px_14px_rgba(251,120,0,0.3)]" type="submit"><span>Kirim</span><span class="material-symbols-outlined">arrow_forward</span></button></form></div></div><div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4"><p class="font-body-sm text-body-sm text-surface-variant">© 2026 Santoso Aluminium. Hak Cipta Dilindungi.</p><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-surface-variant uppercase tracking-wider">Produk Aluminium</span><span class="w-1 h-1 rounded-full bg-surface-variant"></span><span class="font-label-sm text-label-sm text-surface-variant uppercase tracking-wider">Garansi 5 Tahun</span><span class="w-1 h-1 rounded-full bg-surface-variant"></span><span class="font-label-sm text-label-sm text-surface-variant uppercase tracking-wider">Santoso Aluminium</span></div></div></div></footer>
+<!-- INTERACTIVE SCRIPTS: LOADER, SCROLL REVEALS, COUNTERS, PARALLAX, FAQ & TABS -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // 1. BRAND INTRO LOADER
+  const loader = document.getElementById("brand-loader");
+  const loaderContent = document.getElementById("loader-content");
+  setTimeout(() => {
+    if (loader) {
+      loaderContent.classList.add("scale-95", "opacity-0");
+      loader.classList.add("opacity-0");
+      setTimeout(() => loader.remove(), 700);
+    }
+  }, 450);
+
+  // 2. SCROLL REVEAL (IntersectionObserver)
+  const revealItems = document.querySelectorAll(".reveal-item");
+  revealItems.forEach(el => el.classList.add("reveal-init"));
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("reveal-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: "0px 0px -40px 0px"
+  });
+
+  revealItems.forEach(el => revealObserver.observe(el));
+
+  // 3. STATS COUNT-UP ANIMATION
+  let countersStarted = false;
+  const counters = document.querySelectorAll(".counter-val");
+  const progressBars = document.querySelectorAll(".progress-bar-fill");
+
+  const startCounters = () => {
+    counters.forEach(counter => {
+      const target = +counter.getAttribute("data-target");
+      const duration = 1600;
+      const stepTime = 25;
+      const totalSteps = duration / stepTime;
+      let step = 0;
+
+      const timer = setInterval(() => {
+        step++;
+        const current = Math.round((step / totalSteps) * target);
+        counter.textContent = current;
+        if (step >= totalSteps) {
+          counter.textContent = target;
+          clearInterval(timer);
+        }
+      }, stepTime);
+    });
+
+    progressBars.forEach(bar => {
+      const w = bar.getAttribute("data-progress");
+      if (w) bar.style.width = w;
+    });
+  };
+
+  const statsSection = document.querySelector(".counter-val");
+  if (statsSection) {
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersStarted) {
+          countersStarted = true;
+          startCounters();
+        }
+      });
+    }, { threshold: 0.2 });
+    statsObserver.observe(statsSection.closest("section") || statsSection);
+  }
+
+  // 4. HERO SECTION 3D TILT ON MOUSEMOVE
+  const tiltContainer = document.getElementById("hero-tilt-container");
+  const tiltWrapper = document.getElementById("hero-tilt-wrapper");
+  if (tiltWrapper && tiltContainer && window.matchMedia("(min-width: 1024px)").matches) {
+    tiltWrapper.addEventListener("mousemove", (e) => {
+      const rect = tiltWrapper.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      const rotateX = ((y - centerY) / centerY) * -5;
+      const rotateY = ((x - centerX) / centerX) * 5;
+      tiltContainer.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.01, 1.01, 1.01)`;
+    });
+
+    tiltWrapper.addEventListener("mouseleave", () => {
+      tiltContainer.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)";
+    });
+  }
+
+  // 5. NAVBAR SCROLL BLUR & ACTIVE SECTION TRACKER
+  const navbar = document.getElementById("main-nav");
+  const navLinks = document.querySelectorAll("#nav-menu a");
+  const navMenu = document.getElementById("nav-menu");
+  const brandLink = navbar.querySelector('a[data-path="beranda"]');
+  const navActions = navMenu && navMenu.nextElementSibling;
+  const sections = document.querySelectorAll("main section[id]");
+
+  if (brandLink) {
+    brandLink.classList.add("brand-link");
+    const brandMark = brandLink.querySelector("img");
+    const brandName = brandLink.querySelector("span.font-headline-sm");
+    if (brandMark) brandMark.classList.add("brand-mark");
+    if (brandName) brandName.classList.add("brand-name");
+  }
+
+  if (navActions) {
+    navActions.classList.add("nav-actions");
+    const contactLink = navActions.querySelector('a[data-path="kontak"]');
+    const menuToggle = document.createElement("button");
+    const menuIcon = document.createElement("span");
+    menuToggle.type = "button";
+    menuToggle.id = "mobile-nav-toggle";
+    menuToggle.className = "mobile-nav-toggle";
+    menuToggle.setAttribute("aria-controls", "nav-menu");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Buka menu");
+    menuIcon.className = "material-symbols-outlined";
+    menuIcon.setAttribute("aria-hidden", "true");
+    menuIcon.textContent = "menu";
+    menuToggle.appendChild(menuIcon);
+    navActions.insertBefore(menuToggle, contactLink || navActions.firstChild);
+
+    if (contactLink) {
+      contactLink.classList.add("contact-cta");
+      contactLink.setAttribute("aria-label", "Hubungi Santoso Aluminium");
+      const contactIcon = contactLink.querySelector(".material-symbols-outlined");
+      if (contactIcon) {
+        contactIcon.textContent = "chat";
+        contactIcon.setAttribute("aria-hidden", "true");
+      }
+    }
+
+    const setMenuOpen = (isOpen) => {
+      navMenu.classList.toggle("mobile-open", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Tutup menu" : "Buka menu");
+      menuIcon.textContent = isOpen ? "close" : "menu";
+    };
+
+    menuToggle.addEventListener("click", () => {
+      setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+    });
+    navLinks.forEach(link => link.addEventListener("click", () => setMenuOpen(false)));
+    if (contactLink) contactLink.addEventListener("click", () => setMenuOpen(false));
+    document.addEventListener("click", (event) => {
+      if (!navbar.contains(event.target)) setMenuOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth >= 1024) setMenuOpen(false);
+    });
+  }
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 40) {
+      navbar.classList.add("bg-surface-container-lowest/95", "shadow-md");
+      navbar.classList.remove("bg-surface-container-lowest/80");
+    } else {
+      navbar.classList.remove("bg-surface-container-lowest/95", "shadow-md");
+      navbar.classList.add("bg-surface-container-lowest/80");
+    }
+
+    let current = "";
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 120;
+      if (window.scrollY >= top) {
+        current = sec.getAttribute("id");
+      }
+    });
+
+    navLinks.forEach(link => {
+      const href = link.getAttribute("href");
+      if (href === `#${current}` || (current === "" && href === "#")) {
+        link.classList.add("bg-surface-container", "text-primary", "font-bold");
+        link.classList.remove("text-on-surface-variant");
+      } else {
+        link.classList.remove("bg-surface-container", "text-primary", "font-bold");
+        link.classList.add("text-on-surface-variant");
+      }
+    });
+  });
+
+  // 6. PORTFOLIO TABS FILTER
+  const filterBtns = document.querySelectorAll(".portfolio-filter-btn");
+  const portfolioCards = document.querySelectorAll(".portfolio-card");
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      filterBtns.forEach(b => {
+        b.classList.remove("bg-primary", "text-on-primary");
+        b.classList.add("bg-surface-container-low", "text-on-surface-variant");
+      });
+      btn.classList.add("bg-primary", "text-on-primary");
+      btn.classList.remove("bg-surface-container-low", "text-on-surface-variant");
+
+      const cat = btn.getAttribute("data-category");
+      portfolioCards.forEach(card => {
+        const itemCat = card.getAttribute("data-cat");
+        if (cat === "all" || itemCat === cat) {
+          card.style.display = "block";
+          setTimeout(() => { card.style.opacity = "1"; card.style.transform = "scale(1)"; }, 20);
+        } else {
+          card.style.opacity = "0";
+          card.style.transform = "scale(0.96)";
+          setTimeout(() => { card.style.display = "none"; }, 250);
+        }
+      });
+    });
+  });
+
+  // 7. ACCORDION FAQ INTERACTION
+  const faqToggles = document.querySelectorAll(".faq-toggle");
+  faqToggles.forEach(toggle => {
+    toggle.addEventListener("click", () => {
+      const content = toggle.nextElementSibling;
+      const icon = toggle.querySelector(".faq-icon");
+      const isOpen = content.style.maxHeight && content.style.maxHeight !== "0px";
+
+      document.querySelectorAll(".faq-content").forEach(c => c.style.maxHeight = null);
+      document.querySelectorAll(".faq-icon").forEach(i => i.classList.remove("rotate-180"));
+
+      if (!isOpen) {
+        content.style.maxHeight = content.scrollHeight + "px";
+        icon.classList.add("rotate-180");
+      }
+    });
+  });
+
+});
+</script>
+<script src="/js/app.js"></script>
+</body></html>

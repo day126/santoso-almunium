@@ -1,0 +1,21 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+#form-success-banner {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#form-success-banner.hidden {
+  opacity: 0;
+  transform: translateY(-6px);
+}

@@ -1,0 +1,269 @@
+body {
+  min-height: 100vh;
+  background: #f5f7fa;
+  color: #15243a;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.site-header {
+  display: flex;
+  max-width: 1120px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #0a1f44;
+  font-size: 0.95rem;
+  font-weight: 750;
+  letter-spacing: 0.015em;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: contain;
+}
+
+.back-link,
+.project-cta {
+  color: #8e4300;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.project-cta:hover {
+  text-decoration: underline;
+}
+
+.case-main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 5rem;
+}
+
+#case-detail {
+  overflow: visible;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.project-intro {
+  max-width: 760px;
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  color: #994700;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.project-intro h1 {
+  margin: 0.65rem 0 0.75rem;
+  color: #0a1f44;
+  font-size: clamp(2.2rem, 5vw, 3.75rem);
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+.project-intro > p,
+.project-details p {
+  color: #536174;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.partner-note {
+  margin-top: 1.25rem;
+  padding: 0.9rem 1rem;
+  border-left: 3px solid #e66c00;
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: #fff3e9;
+}
+
+.project-gallery,
+.project-details,
+.related-projects {
+  margin-top: 2.5rem;
+}
+
+.project-gallery h2,
+.project-details h2,
+.related-projects h2 {
+  margin: 0 0 1rem;
+  color: #0a1f44;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  letter-spacing: -0.02em;
+}
+
+.gallery-grid,
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.gallery-card,
+.related-card {
+  min-width: 0;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #e3e8ef;
+  border-radius: 0.9rem;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(10, 31, 68, 0.07);
+}
+
+.gallery-card:first-child {
+  grid-column: span 2;
+}
+
+.gallery-card img,
+.related-card img {
+  display: block;
+  width: 100%;
+  height: 17rem;
+  object-fit: cover;
+  background: #e8edf2;
+}
+
+.gallery-card:first-child img {
+  height: clamp(18rem, 44vw, 30rem);
+}
+
+.gallery-card figcaption,
+.related-card-copy {
+  padding: 0.9rem 1rem;
+  color: #536174;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.project-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.project-details > div {
+  padding: 1.5rem;
+  border: 1px solid #e3e8ef;
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+.project-details h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.project-details p {
+  margin: 0;
+}
+
+.project-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1.15rem;
+  border-radius: 0.65rem;
+  background: #e66c00;
+  color: #fff;
+}
+
+.project-cta:hover {
+  background: #994700;
+  color: #fff;
+}
+
+.related-card {
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.related-card:hover {
+  box-shadow: 0 12px 30px rgba(10, 31, 68, 0.13);
+}
+
+.related-card img {
+  height: 13rem;
+}
+
+.related-card-copy strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #0a1f44;
+}
+
+.empty-state {
+  padding: 2rem;
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    align-items: flex-start;
+    padding: 1rem 1rem 0;
+  }
+
+  .brand {
+    gap: 0.5rem;
+    font-size: 0.78rem;
+  }
+
+  .brand img {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .back-link {
+    max-width: 7rem;
+    padding-top: 0.4rem;
+    font-size: 0.82rem;
+    text-align: right;
+  }
+
+  .case-main {
+    padding: 2rem 1rem 3.5rem;
+  }
+
+  .gallery-grid,
+  .related-grid,
+  .project-details {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card:first-child {
+    grid-column: auto;
+  }
+
+  .gallery-card img,
+  .gallery-card:first-child img,
+  .related-card img {
+    height: 14rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

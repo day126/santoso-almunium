@@ -1,0 +1,25 @@
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local databases and SQLite sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated output and Vercel settings
+coverage/
+dist/
+build/
+.vercel/

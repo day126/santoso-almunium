@@ -1,0 +1,103 @@
+{
+  "produk": [
+    {
+      "id": "w121",
+      "nama": "W121 Seri",
+      "kategori": "Jendela luar",
+      "deskripsi": "Sistem jendela luar dengan desain triple sealing. Ukuran dapat disesuaikan dengan kebutuhan proyek.",
+      "spesifikasi": "Kaca berongga 5 mm + 20A + 5 mm; lebar profil 121 mm; ketebalan profil 2,0 mm.",
+      "material": "Profil aluminium 6063-T5.",
+      "warna": ["Hitam", "Putih", "Abu-abu"]
+    },
+    {
+      "id": "w112",
+      "nama": "W112 Seri",
+      "kategori": "Jendela luar",
+      "deskripsi": "Sistem jendela luar dengan pilihan bukaan yang dapat disesuaikan untuk kebutuhan bangunan.",
+      "spesifikasi": "Kaca berongga 5 mm + 20A + 5 mm; lebar profil 112 mm; ketebalan profil 2,0 mm.",
+      "material": "Profil aluminium.",
+      "warna": ["Hitam", "Putih", "Abu-abu"]
+    },
+    {
+      "id": "w85",
+      "nama": "W85 Seri",
+      "kategori": "Jendela luar",
+      "deskripsi": "Jendela dengan desain garis sederhana dan pilihan ukuran yang dapat disesuaikan.",
+      "spesifikasi": "Kaca berongga 5 mm + 15A + 5 mm; lebar profil 85 mm; ketebalan profil 1,4 mm.",
+      "material": "Profil aluminium.",
+      "warna": ["Abu-abu"]
+    },
+    {
+      "id": "w60",
+      "nama": "W60 Seri",
+      "kategori": "Jendela luar",
+      "deskripsi": "Sistem jendela dengan seal karet EPDM untuk mendukung insulasi suara serta ketahanan terhadap angin dan hujan.",
+      "spesifikasi": "Kaca tempered 5 mm; lebar profil 60 mm; ketebalan profil 1,4 mm.",
+      "material": "Profil aluminium dan seal karet EPDM.",
+      "warna": ["Hitam", "Putih", "Abu-abu"]
+    },
+    {
+      "id": "w120",
+      "nama": "W120 Push Pull System",
+      "kategori": "Jendela geser",
+      "deskripsi": "Sistem jendela geser push-pull dengan pilihan ukuran yang dapat disesuaikan.",
+      "spesifikasi": "Kaca berongga 5 mm + 12A + 5 mm; lebar profil 120 mm; ketebalan profil 1,4 mm.",
+      "material": "Profil aluminium 6063-T5.",
+      "warna": ["Hitam", "Putih", "Abu-abu"]
+    },
+    {
+      "id": "w868",
+      "nama": "W868 Seri",
+      "kategori": "Jendela geser",
+      "deskripsi": "Sistem jendela geser dengan pilihan kaca tunggal atau ganda dan ukuran yang dapat disesuaikan.",
+      "spesifikasi": "Pilihan kaca tunggal atau ganda; lebar profil 86 mm; ketebalan profil 1,2 mm.",
+      "material": "Profil aluminium.",
+      "warna": ["Hitam", "Putih", "Abu-abu"]
+    },
+    {
+      "id": "w95-140",
+      "nama": "W95-140 Seri",
+      "kategori": "Jendela geser",
+      "deskripsi": "Sistem jendela dengan beberapa pilihan warna dan ukuran yang dapat disesuaikan.",
+      "spesifikasi": "Pilihan kaca tunggal atau ganda; lebar profil 65 mm; ketebalan profil 2,0 mm.",
+      "material": "Profil aluminium.",
+      "warna": ["Hitam", "Abu-abu", "Cokelat", "Motif cokelat kayu"]
+    },
+    {
+      "id": "w121-182",
+      "nama": "W121-182 Seri",
+      "kategori": "Pintu geser heavy-duty",
+      "deskripsi": "Pintu geser heavy-duty dengan konfigurasi dua atau tiga jalur yang dapat disesuaikan.",
+      "spesifikasi": "Kaca berongga 5 mm + 20A + 5 mm; pilihan konfigurasi dua jalur dan dua pintu, atau tiga jalur dan dua pintu dengan layar.",
+      "material": "Profil aluminium.",
+      "warna": ["Hitam", "Putih", "Abu-abu"]
+    },
+    {
+      "id": "w102",
+      "nama": "W102 Seri",
+      "kategori": "Partisi",
+      "deskripsi": "Sistem partisi untuk kebutuhan ruang residensial dan komersial.",
+      "spesifikasi": "Kaca tempered 8 mm dengan pilihan kaca 10 mm atau 12 mm; lebar profil 102 mm; ketebalan profil 1,0 mm.",
+      "material": "Profil aluminium.",
+      "warna": ["Hitam", "Putih"]
+    },
+    {
+      "id": "w35",
+      "nama": "W35 Seri",
+      "kategori": "Partisi narrow-frame",
+      "deskripsi": "Partisi berprofil ramping dengan opsi pintu ayun.",
+      "spesifikasi": "Kaca tempered 8 mm dengan pilihan kaca 10 mm atau 12 mm; lebar profil 65 mm; ketebalan profil 2,0 mm.",
+      "material": "Profil aluminium.",
+      "warna": ["Hitam"]
+    },
+    {
+      "id": "sun-room",
+      "nama": "Sun Room Series",
+      "kategori": "Sun room",
+      "deskripsi": "Sistem sun room untuk perluasan ruang dengan integrasi alam.",
+      "spesifikasi": "Rancangan mengacu pada kebutuhan dan ukuran proyek.",
+      "material": "Tidak dirinci di brosur.",
+      "warna": []
+    }
+  ]
+}

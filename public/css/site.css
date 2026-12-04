@@ -1,0 +1,335 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+#form-success-banner {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#form-success-banner.hidden {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+#main-nav > div {
+  position: relative;
+}
+
+#main-nav .brand-link {
+  min-width: 0;
+  gap: 0.65rem;
+}
+
+#main-nav .brand-mark {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+#main-nav .brand-name {
+  white-space: nowrap;
+}
+
+#main-nav .nav-actions {
+  flex: 0 0 auto;
+}
+
+#main-nav .nav-actions > img {
+  display: none;
+}
+
+.mobile-nav-toggle {
+  display: none;
+}
+
+#nav-menu.mobile-open {
+  display: flex !important;
+}
+
+#loader-content > div:first-child,
+#loader-content > div:nth-child(2) {
+  display: none;
+}
+
+#loader-content::before {
+  display: block;
+  width: min(16rem, 72vw);
+  aspect-ratio: 1640 / 1100;
+  content: "";
+  background: url("/assets/logo/santoso-wordmark-transparent.png") center / contain no-repeat;
+}
+
+#brand-loader {
+  background-color: #f8f9ff !important;
+}
+
+.animate-float-slow,
+.animate-float-reverse,
+.animate-pulse-ring,
+.animate-ping,
+.animate-bounce,
+.animate-pulse {
+  animation: none !important;
+}
+
+.animated-mesh-bg {
+  background: #0a1f44 !important;
+  background-image: none !important;
+  animation: none !important;
+}
+
+.sheen-glow::after {
+  display: none !important;
+}
+
+.reveal-init {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  will-change: auto;
+}
+
+#hero-tilt-container {
+  transform: none !important;
+}
+
+#beranda > .absolute:first-child {
+  display: none;
+}
+
+#estimasi-rab [data-location] {
+  height: 8rem !important;
+  background: #e8edf2 !important;
+}
+
+#estimasi-rab [data-location] > .absolute {
+  display: none !important;
+}
+
+#estimasi-rab [data-location] > .relative {
+  flex-direction: row;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+#estimasi-rab [data-location] > .relative .material-symbols-outlined {
+  margin-bottom: 0;
+  color: #994700 !important;
+}
+
+#estimasi-rab [data-location] > .relative .font-label-md {
+  background: transparent;
+  box-shadow: none;
+  color: #0a1f44;
+}
+
+#portfolio-grid {
+  gap: 1.5rem;
+}
+
+.portfolio-card {
+  height: auto !important;
+  border: 1px solid #e3e8ef;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(10, 31, 68, 0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+.portfolio-card:hover {
+  transform: none !important;
+  box-shadow: 0 12px 30px rgba(10, 31, 68, 0.12);
+}
+
+.portfolio-card > img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transform: none !important;
+}
+
+.portfolio-card > div {
+  position: static !important;
+  inset: auto !important;
+  display: block;
+  padding: 1.5rem !important;
+  background: #fff !important;
+  color: #0b1c30 !important;
+}
+
+.portfolio-card > div h3 {
+  margin: 0.85rem 0 0.5rem;
+  color: #0a1f44 !important;
+  font-size: 1.25rem;
+}
+
+.portfolio-card > div p {
+  margin-bottom: 1rem;
+  color: #44464e !important;
+}
+
+.portfolio-card > div a {
+  color: #994700 !important;
+}
+
+@media (max-width: 1023px) {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+
+  #main-nav > div {
+    height: 4.5rem !important;
+    gap: 0.5rem;
+    padding-right: 1rem !important;
+    padding-left: 1rem !important;
+  }
+
+  #main-nav .brand-mark {
+    width: 2.1rem;
+    height: 2.1rem;
+  }
+
+  #main-nav .brand-name {
+    font-size: 0.85rem !important;
+    letter-spacing: -0.02em;
+  }
+
+  #main-nav .nav-actions {
+    gap: 0.5rem;
+  }
+
+  .mobile-nav-toggle {
+    display: inline-flex;
+    width: 2.6rem;
+    height: 2.6rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dfe4eb;
+    border-radius: 0.75rem;
+    background: #fff;
+    color: #0a1f44;
+    cursor: pointer;
+  }
+
+  #main-nav .contact-cta {
+    width: 2.6rem;
+    height: 2.6rem;
+    padding: 0.5rem !important;
+    justify-content: center;
+  }
+
+  #main-nav .contact-cta > span {
+    font-size: 0;
+  }
+
+  #main-nav .contact-cta .material-symbols-outlined {
+    font-size: 1.25rem !important;
+  }
+
+  #nav-menu.mobile-open {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 1rem;
+    left: 1rem;
+    z-index: 60;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.5rem;
+    border: 1px solid #e3e8ef;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(10, 31, 68, 0.14);
+  }
+
+  #nav-menu.mobile-open a {
+    padding: 0.85rem 1rem;
+  }
+
+  main.pt-20 {
+    padding-top: 4.5rem !important;
+  }
+
+  #beranda h1 {
+    font-size: clamp(2.2rem, 8.5vw, 3.25rem);
+    line-height: 1.12;
+  }
+
+  #hero-tilt-container > img {
+    height: min(26rem, 88vw) !important;
+  }
+
+  #estimasi-rab .lg\:col-span-7 {
+    padding: 1.5rem;
+  }
+
+  body > div.fixed.bottom-6.right-6.z-40 {
+    right: 1rem;
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  body > div.fixed.bottom-6.right-6.z-40 > a {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #main-nav .brand-name {
+    font-size: 0.75rem !important;
+  }
+
+  #main-nav .brand-link {
+    gap: 0.45rem;
+  }
+
+  #portfolio-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+  }
+
+  #portfolio-tabs button {
+    flex: 0 0 auto;
+  }
+
+  #estimasi-rab .lg\:col-span-7 {
+    padding: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
