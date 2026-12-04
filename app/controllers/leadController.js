@@ -18,6 +18,13 @@ function createLead(req, res) {
     });
   }
 
+  if (!db) {
+    return res.status(503).json({
+      success: false,
+      message: 'Penyimpanan formulir belum dikonfigurasi untuk deployment ini.',
+    });
+  }
+
   const insert = db.prepare(`
     INSERT INTO leads (name, whatsapp, project_type, notes, created_at)
     VALUES (?, ?, ?, ?, datetime('now'))
